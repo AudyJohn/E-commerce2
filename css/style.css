@@ -1,0 +1,243 @@
+:root {
+    --primary-color: #007bff; 
+    --secondary-color: #6c757d;
+    --dark-bg: #212529;
+    --light-text: #f8f9fa;
+    --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.backwrap {
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; 
+    overflow: hidden;
+}
+
+.gradient {
+
+    background: radial-gradient(circle at 50% 50%, #275c43 0%, #093817 80%);
+}
+
+.back-shapes {
+    width: 100%;
+    height: 100%;
+}
+
+
+.back-shapes span {
+    position: absolute;
+    display: block;
+    width: 30px;
+    height: 30px;
+
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: rgba(255, 255, 255, 0.4); 
+    animation: floating-anim 3s ease-in-out infinite alternate;
+}
+
+.back-shapes span.circle {
+    border-radius: 50%;
+}
+
+.back-shapes span.cross::before {
+    content: 'Act'; 
+    position: absolute;
+    top: -3px; 
+    left: 0px;
+    font-size: 30px;
+    line-height: 1;
+    border: none;
+}
+
+.back-shapes span.cross {
+    border: none; 
+    width: 20px;
+    height: 20px;
+}
+
+.back-shapes span.triangle {
+    border: none;
+    background-color: transparent;
+    border-top: 25px solid rgba(255, 255, 255, 0.4);
+    border-left: 20px solid transparent;
+    border-right: 20px solid transparent;
+    width: 0;
+    height: 0;
+}
+
+/* Floating Animation */
+@keyframes floating-anim {
+    0% {
+        transform: translate(0, 0) rotate(0deg);
+        opacity: 0.6;
+    }
+    50% {
+        transform: translate(15px, 20px) rotate(15deg);
+        opacity: 0.9;
+    }
+    100% {
+        transform: translate(0, 0) rotate(0deg);
+        opacity: 0.6;
+    }
+}
+
+
+
+
+
+.content-wrapper {
+    border-radius: 10px;
+    position: relative; 
+    z-index: 10; 
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.2);
+}
+
+
+.content-wrapper h1,
+.content-wrapper h2,
+.content-wrapper h3,
+.content-wrapper h4,
+.content-wrapper h5,
+.content-wrapper h6,
+.content-wrapper p,
+.content-wrapper .lead,
+.content-wrapper .card-title,
+.content-wrapper .card-text {
+    color: var(--light-text); 
+}
+
+
+.card {
+    background-color: rgba(255, 255, 255, 0.05); 
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--light-text);
+}
+
+.card .card-body {
+    background-color: rgba(255, 255, 255, 0.02); 
+
+.card-title, .fw-bold.fs-4 {
+    color: var(--light-text); 
+}
+
+
+
+    
+    color: var(--light-text); 
+
+.feature-box {
+    
+    border: 1px solid rgba(255, 255, 255, 0.1); 
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+    background-color: rgba(255, 255, 255, 0.05); 
+    color: var(--light-text);
+}
+
+.feature-box h3 {
+    color: var(--light-text); 
+}
+
+.feature-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+    position: relative;
+    z-index: 20;
+}
+
+.btn {
+    margin: 15px auto;
+    background-color: var(--primary-color); 
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s; 
+}
+
+.btn:hover {
+    background-color: #0056b3; 
+    transform: scale(1.05);
+    color: white;
+}
+
+body {
+    font-family: var(--font-family);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+    background-color: transparent; 
+}
+
+
+.navbar {
+    background-color: var(--dark-bg) !important;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: var(--light-text) !important;
+}
+
+
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3; 
+    border-color: #0056b3;
+}
+
+
+.card-img-top {
+    height: 200px; 
+    object-fit: cover;
+}
+
+
+footer {
+    background-color: var(--dark-bg) !important;
+    color: var(--light-text);
+}
+
+footer a {
+    color: var(--light-text);
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--primary-color);
+}
+
+
+h1, h2, h3, h4, h5, h6 {
+    
+    color: #333; 
+}
+
+
+.lead {
+
+    color: #555;
+}
+
+@media (max-width: 768px) {
+    .card-img-top {
+        height: 150px;
+    }
+}
